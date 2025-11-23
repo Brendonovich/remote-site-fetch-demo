@@ -1,0 +1,14 @@
+{
+	"name": "tauri-fetch-polyfill",
+	"scripts": {
+		"build": "tsdown index.ts"
+	},
+	"dependencies": {
+		"@tauri-apps/plugin-http": "^2.5.4",
+		"tsdown": "^0.16.6",
+		"vite": "^7.2.4"
+	},
+	"devDependencies": {
+		"@rolldown/binding-darwin-arm64": "1.0.0-beta.51"
+	}
+}
